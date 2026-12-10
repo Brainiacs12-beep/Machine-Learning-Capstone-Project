@@ -49,11 +49,12 @@ Accuracy, Precision, Recall, F1-Score, and Confusion Matrix.
 ## Results
 Test set performance (replace with the numbers from your notebook):
 
-Model                      	Accuracy	         Precision	          Recall	        F1-Score
-Logistic Regression        	0.804	              0.793            	0.667	             0.724
-Decision Tree	              0.799              	0.837	            0.594	             0.695
-Random Forest	              0.827	              0.806	            0.725	             0.763
-KNN                        	0.816	              0.810	              0.681            0.740 
+Model	Accuracy	Precision	Recall	F1-Score
+Logistic Regression	0.804	0.793	0.667	0.724
+Decision Tree	0.799	0.837	0.594	0.695
+Random Forest	0.827	0.806	0.725	0.763
+KNN	0.816	0.810	0.681	0.740
+
 
 
 ## Key Finding
