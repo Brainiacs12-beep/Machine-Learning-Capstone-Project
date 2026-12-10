@@ -102,5 +102,5 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Jupyter Notebook
 - Try other models such as Gradient Boosting or SVM
 
 ## Author
-[Your Name]
+Ms. Prerna Vishnu Nichat
 Honeywell Future Skills Internship
