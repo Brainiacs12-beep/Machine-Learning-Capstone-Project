@@ -63,10 +63,10 @@ The results are shown in screenshot file
 ## Screenshots
 
 ### Model Comparison
-![Model Comparison](screenshots/model_comparison.png)
+In placeholder of Screenshot
 
 ### Confusion Matrices
-![Confusion Matrices](screenshots/confusion_matrices.png)
+In Placeholder of screenshot 
 
 ### Feature Importance
 ![Feature Importance](screenshots/feature_importance.png)
